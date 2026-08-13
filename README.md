@@ -1,20 +1,20 @@
-# PPE Detection - Deployment
+# 🦺 PPE Detection System (Safety Helmet & Vest)
 
-## تشغيل التطبيق محلياً
+A real-time Computer Vision application built with **YOLOv8** and **Streamlit** to automate Personal Protective Equipment (PPE) compliance monitoring in industrial and construction environments.
 
-1. تثبيت المكتبات:
-```
-pip install -r requirements.txt
-```
+---
 
-2. تشغيل التطبيق:
-```
-streamlit run app.py
-```
+## ✨ Features
 
-3. هيفتح تلقائي على المتصفح على `http://localhost:8501`
+* **Multi-Class Object Detection:** Detects Safety Helmets and Vests in both images and videos.
+* **Interactive Dashboard:** Real-time confidence threshold adjustment and analytics summary (detection counts).
+* **High Performance:** Powered by fine-tuned YOLOv8 for fast and accurate inference.
 
-## الملفات
-- `app.py` — تطبيق Streamlit (رفع صورة/فيديو + عرض النتيجة بالـ bounding boxes)
-- `best.pt` — أوزان الموديل المدرب (YOLOv8n, Classes: Helmet, Vest)
-- `requirements.txt` — المكتبات المطلوبة
+---
+
+## 🚀 Local Installation & Setup
+
+### 1. Clone & Navigate to Repository
+```bash
+git clone [https://github.com/Mahmoud7722/Safety-Helmet-Vest-Detection-Using-YOLOv8.git](https://github.com/Mahmoud7722/Safety-Helmet-Vest-Detection-Using-YOLOv8.git)
+cd Safety-Helmet-Vest-Detection-Using-YOLOv8

@@ -2,6 +2,8 @@
 
 Real-time computer vision application built with **YOLOv8**, **OpenCV**, and **Streamlit** to automate Personal Protective Equipment (PPE) compliance monitoring in industrial and construction environments.
 
+**Live demo:** https://vesthelmetdeploy.streamlit.app/
+
 ## Features
 
 - **Multi-class object detection:** detects safety helmets and vests in images and videos.
